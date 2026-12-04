@@ -1,0 +1,560 @@
+%PDF-1.3
+%‚„œ”
+1 0 obj
+<<
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
+>>
+endobj
+2 0 obj
+<<
+/Count 2
+/Kids [ 3 0 R 10 0 R ]
+/Type /Pages
+>>
+endobj
+3 0 obj
+<<
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+4 0 obj
+<<
+/Length 5722
+>>
+stream
+1 0 0 1 0 0 cm
+BT
+/F1 12 Tf
+14.4 TL
+ET
+0.843137 0.866667 0.905882 RG
+n
+58 38 m
+537.2756 38 l
+S
+BT
+/F1 8.2 Tf
+9.84 TL
+ET
+0.266667 0.317647 0.415686 rg
+BT
+1 0 0 1 58 23 Tm
+(Supplementary evaluation workflow) Tj
+T*
+ET
+BT
+1 0 0 1 532.7164 23 Tm
+(1) Tj
+T*
+ET
+q
+1 0 0 1 58 774.8898 cm
+q
+0.266667 0.317647 0.415686 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 9 Tf
+12 TL
+(SUPPLEMENTARY PROTOCOL) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 741.8898 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 4 Tm
+/F2 21 Tf
+25 TL
+(Five\055Fold Radar\055to\055ECG Evaluation Workflow) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 708.2898 cm
+q
+0.266667 0.317647 0.415686 rg
+BT
+1 0 0 1 0 17.2 Tm
+/F1 9.4 Tf
+13.3 TL
+(Protocol summary and annotated pseudocode for the evaluation described in Sections 2\0566 and 5\0561\2265\0563 and) Tj
+T*
+(Supplementary Sections S1\054 S7\054 S10\054 and S12\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 658.6898 cm
+q
+BT
+1 0 0 1 0 32.6 Tm
+14.2 TL
+/F2 10 Tf
+0.094118 0.133333 0.203922 rg
+(Data access rule\056) Tj
+/F1 10 Tf
+( In each fold\054 the outer\055training ECG can be used for calibration and supervised training\056) Tj
+T*
+(The held\055out ECG is read after the held\055out predictions are saved\056 The pseudocode describes the workflow\056) Tj
+T*
+(Running the reported evaluation requires the original implementation and access to the study inputs\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 633.6898 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 12 Tf
+15 TL
+(1\056 Fix the participant splits) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 599.2898 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 18.4 Tm
+/F1 10 Tf
+14.2 TL
+-0.080232 Tw
+(Table 4 assigns each of the 35 participants to a single held\055out fold\056 The other 28 participants form that fold\222s) Tj
+T*
+0 Tw
+(outer\055training set\056 Recordings from the same participant stay on the same side of the split within each fold\056) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 458.0898 cm
+q
+0.94902 0.960784 0.976471 rg
+n
+0 133.2 479.2756 -22.2 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 8 116 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F2 9.5 Tf
+12.2 TL
+(Fold) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 79.89134 116 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F2 9.5 Tf
+12.2 TL
+(Held\055out participant IDs) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 8 93.8 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(F1) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 79.89134 93.8 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(P04\054 P09\054 P13\054 P18\054 P26\054 P31\054 P35) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 8 71.6 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(F2) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 79.89134 71.6 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(P02\054 P06\054 P12\054 P21\054 P24\054 P29\054 P33) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 8 49.4 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(F3) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 79.89134 49.4 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(P01\054 P08\054 P15\054 P17\054 P25\054 P30\054 P34) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 8 27.2 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(F4) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 79.89134 27.2 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(P03\054 P07\054 P11\054 P20\054 P22\054 P27\054 P32) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 8 5 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(F5) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 79.89134 5 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 2.7 Tm
+/F1 9.5 Tf
+12.2 TL
+(P05\054 P10\054 P14\054 P16\054 P19\054 P23\054 P28) Tj
+T*
+ET
+Q
+Q
+q
+1 J
+1 j
+0.843137 0.866667 0.905882 RG
+0.55 w
+n
+0 133.2 m
+479.2756 133.2 l
+S
+0.45 w
+n
+0 111 m
+479.2756 111 l
+S
+n
+0 88.8 m
+479.2756 88.8 l
+S
+n
+0 66.6 m
+479.2756 66.6 l
+S
+n
+0 44.4 m
+479.2756 44.4 l
+S
+n
+0 22.2 m
+479.2756 22.2 l
+S
+n
+0 0 m
+479.2756 0 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 58 433.0898 cm
+q
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 3 Tm
+/F2 12 Tf
+15 TL
+(2\056 Prepare and freeze the fold\055specific settings) Tj
+T*
+ET
+Q
+Q
+q
+1 0 0 1 58 310.2898 cm
+q
+0.94902 0.960784 0.976471 rg
+n
+0 116.8 479.2756 -116.8 re
+f*
+0 0 0 rg
+BT
+/F1 10 Tf
+12 TL
+ET
+q
+1 0 0 1 10 8 cm
+0.094118 0.133333 0.203922 rg
+BT
+1 0 0 1 0 92.4 Tm
+/F3 8.4 Tf
+11.2 TL
+(train\137ids \075 all\137ids minus held\137out\137ids\133fold\135) Tj
+T*
+(training\137pairs \075 load\137outer\137training\137radar\137and\137ecg\050train\137ids\051) Tj
+T*
+(training\137radar \075 preprocess\137and\137screen\137training\137radar\050training\137pairs\056radar\051) Tj
+T*
+(training\137ecg \075 process\137training\137ecg\050training\137pairs\056ecg\051) Tj
+T*
+(priors \075 fit\137lag\137polarity\137and\137detector\050training\137radar\054 training\137ecg\051) Tj
+T*
+(targets \075 normalize\137training\137ecg\137per\137segment\050training\137ecg\051) Tj
+T*
+(ddim\137steps \075 tune\137ddim\137on\137inner\137validation\050trained\137validation\137checkpoints\051) Tj
+T*
+(checkpoint \075 load\137reported\137final\137checkpoint\050fold\054 epoch\075500\051) Tj
+T*
+(freeze\050priors\054 ddim\137steps\054 checkpoint\051) Tj
+T*
+ET
+Q
+q
+1 J
+1 j
+0.843137 0.866667 0.905882 RG
+0.45 w
+n
+0 116.8 m
+479.2756 116.8 l
+S
+n
+0 0 m
+479.2756 0 l
+S
+n
+0 0 m
+0 116.8 l
+S
+n
+479.2756 0 m
+479.2756 116.8 l
+S
+Q
+Q
+Q
+q
+1 0 0 1 58 301.2898 cm
+Q
+q
+1 0 0 1 58 261.3898 cm
+q
+BT
+1 0 0 1 0 30.5 Tm
+13.3 TL
+/F1 9.4 Tf
+0.266667 0.317647 0.415686 rg
+(The main experiment uses shifts of 19\054 21\054 20\054 23\054 and 18 samples at 200 Hz for F1\226F5\054 a polarity prior of \0531 in all) Tj
+T*
+(folds\054 30 DDIM steps with eta \075 0\054 and base inference seed 3103\056 The event\055detector settings belong to the) Tj
+T*
+(respective training folds\056 A rerun can load the original frozen artifacts and their fold provenance\056) Tj
+T*
+ET
+Q
+Q
+
+endstream
+endobj
+5 0 obj
+<<
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
+/F4 9 0 R
+>>
+endobj
+6 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+7 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+8 0 obj
+<<
+/BaseFont /Courier
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+9 0 obj
+<<
+/BaseFont /Symbol
+/Name /F4
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+10 0 obj
+<<
+/Contents 11 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+11 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2096
+>>
+stream
+GauHL>BALX'RnB33%m?\4%/`VbelVde"lA+0,/),Q5u$j"fO/A=#+4+YMUSH2Bj;\\t)tZ$.tQXF8O8Y7""Lna#ALS%DZm<G]i&!+2D\!IRGBII=UY:"\GH8%u3E5!P\&OjMa\'^uXlO$#p#T!ZQs5+UNnn5[P6[]kG1o@aIT#d@pdR9'?cj&\^ba4@fZ!=*fqbpk5k;#dY!4VVA+#fS5YKQ$Zn_[+NfqM\:2"hC]2@HNCJA0RKe(?%=UO6[oZT0S-RsY7&CpE#=]_)'tXOI.08e4><G3D?:ZCA-G$(hRi(aD_=8(S\b!.f,q`@T"Y1%ag([GIuZ*N^2)C@7D>AonO*6V&pW@`#Td-/>0DK#9a@pXrOuMlai]S86"NCREn(Cuk)c]JG,ro7i=Gp?(L?qJ>HAVaJ[_^kP1IiZ=7hN(UcF^,U+H"78XAsA=7<4`nL,U<_51!cncE@X^`+JUa@I,ef,g3'K6A?2iQ/=ndU#QNbEj$:J[DR!Ap];B*ROj/(h:=>-!L_eTlnWN0pVCaq%s:2.85PfO,P*O=B[8P\7[,c$AG-uC9LMbCVHTIX\pu8mk$tjcX4%Nl'\iR3EP)A0C*lc6#&u:M7$''Y55A77@oBRXfq`N!.R$8-L7eYDPam*n"&:&@HD`o,uhCF@e8tcXIH4l`g<4W(*chIA5)kU\#(,F>4>P6nnrXbEJF3(de%E\M_l)Yc-*6AWn&]led&hB_,G0HgL%S1rl,X_Fc%fKW[]uWatd"+[F-'KF0S[8epJPLJ[j)6]P/4=E/Q<g6nJ-SCSJu&Zn,@2.':nJ+-Nt!A[QIZeauTW:1FP<nPq0MkTe8)2[=DZ^p$6ZG^@R,l60K#=C%RnCs`(9WCT_CBF=d"^Yd?HBbJChF.-Z]BGZ"_cg0"Ufm2X!h=ckp3f?abI6#^(ae7taLQA/1nUGofHR-$?kG,]BNXJEl3prGKCM9,eh+`Lb;LrBbloD@Y6+mq.MGi4a=WgKpi=HYe^i^[T"@Dgq+G*40T`SCbi-Fh[T"o0%'*`aBFKB$`:n0]A\f#kIUY+c<L-'T]>Wl:J04iFCG+%a(JjHfA$E(>'P3`Yf_hP2G5"m;R<gc@pZa8FpJKCti1HT%&Od-bo6[p$q#3O-5!`L$MBYFMnnKVE/NL.6PqbZNkPjsWsFh^5J-C[trZdUu)h=CN/J4'MeN94`Z>pB=-qWb2*"@^St<B!MK>U>6>&W*-\,[O.KY*,1<s'82/,9*PG`/,D1Q`+l'RWKM[Ta+bQNnC+XSk+nV!Uj_+8t/bs^M#u'\^[MLHb.#?NmCXZ4j=\Lo@\.smWsjTGJ-$$-(a^/X?MH$Wjhf\pfZm8(B!$&aP8gDScWa*bsZ0N%#8Q)X][^!\k4=lVq:1Rf@T83o#>o9rA84#&,u8a2#-UmUPKoQ9V3ChZeAmd5fR@#FHT[`hPq51SV8r_kYNu7P-3G7II+lI_sI$3p#mbl`q57k$g,J#7)iC+KZJ6c:5DU)q-CTsGSEUR$+icJI%h*J[]ndqq/@&0Beb4r=4IeV%>-Aek<Ueh+iS=ZG%Z/*!;rRc(MU9SGV5\g&D/08>??mE@SbpWXuMepj(_gKbhJ00CL4k?)#0sH]bp@6%ZIJ7a,[:t]iHcG#PLX'<"3rC7"Ia]S1bha&/YdPfHOfICpf^39Y,iu(7GdCeZ$Wu"h#8b.TS#UEQ@Bn+3*>Z#O?[_htR=l0LQU)-DeMQgD3_^%mV]#i[tFib^*H^i%UURW7P;rRL$MF[UOk%:^L)^c">T^H5Q08]qsP8h[2["kQo<[k511nYD"fs67FF&g'<V3c3dYjKFTkg:;C<?=8M9$m,Jf!JTFkbJq<(je1iN[%4redrJ`D(4&<Ho]bt*`?6WnNTN"'V@4n(OF99(;@Tt8_c%ae;K+gJ#UQ^",+Irk?bYJ6fR/5;<ps`Z@`,[;O`%I=[Os7q4D)WF3TP`mkQSdc2H9lUKD@*F@?@G+r,("8J@`,RN+q5C]P9b/IJahn#KuKZ>1MH;4(htZVol2Ejh,-i`P5ASC_ipbRH]sGC&2g'ZBa)&C43MUh2S'k'SpqHIY!kTbI'0YB6h:nZ1=O9"9\i(]_Sn`<Go$D~>
+endstream
+endobj
+12 0 obj
+<<
+/Author ()
+/CreationDate (D\07220261127015125\05308\04700\047)
+/Creator (\050unspecified\051)
+/Keywords ()
+/ModDate (D\07220261127015125\05308\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (Supplementary protocol and pseudocode)
+/Title (Five\055Fold Radar\055to\055ECG Evaluation Workflow)
+/Trapped /False
+>>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000149 00000 n 
+0000000348 00000 n 
+0000006122 00000 n 
+0000006183 00000 n 
+0000006290 00000 n 
+0000006402 00000 n 
+0000006507 00000 n 
+0000006584 00000 n 
+0000006785 00000 n 
+0000008974 00000 n 
+trailer
+<<
+/Size 13
+/Root 1 0 R
+/Info 12 0 R
+/ID [ <fc3bd7c65d4ccbcaeaa5f7a60b651252> <fc3bd7c65d4ccbcaeaa5f7a60b651252> ]
+>>
+startxref
+9334
+%%EOF
