@@ -1,0 +1,309 @@
+{
+  "dataset": "primary self-collected dataset",
+  "source": "Manuscript Table 4 and sections 2.2, 2.3, 2.4, 4.4, 5.3; supplementary S1, S7, S8, S12",
+  "sample_rate_hz": 200,
+  "window_samples": 2048,
+  "segment_samples": 1024,
+  "target_normalization": "original ECG detrending followed by per-segment maximum-absolute scaling",
+  "screening_detector": [
+    72,
+    0.12,
+    0.4,
+    1.5
+  ],
+  "condition_detector_columns": [
+    "min_peak_distance_samples",
+    "min_prominence",
+    "min_rr_seconds",
+    "max_rr_seconds"
+  ],
+  "condition_channels": [
+    "amplitude_adjusted_radar",
+    "cardiac_cycle_phase",
+    "radar_event_mask",
+    "radar_mean_rr",
+    "radar_heart_rate"
+  ],
+  "inference": {
+    "condition_channels": 5,
+    "forward_steps": 100,
+    "reverse_steps": 30,
+    "linear_beta": [
+      0.0001,
+      0.02
+    ],
+    "eta": 0,
+    "checkpoint_epoch": 500,
+    "training_seed": 1101,
+    "base_seed": 3103
+  },
+  "folds": [
+    {
+      "fold": "F1",
+      "held_out_participant_ids": [
+        "P04",
+        "P09",
+        "P13",
+        "P18",
+        "P26",
+        "P31",
+        "P35"
+      ],
+      "outer_training_participant_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P05",
+        "P06",
+        "P07",
+        "P08",
+        "P10",
+        "P11",
+        "P12",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "P25",
+        "P27",
+        "P28",
+        "P29",
+        "P30",
+        "P32",
+        "P33",
+        "P34"
+      ],
+      "lag_samples": 19,
+      "polarity": 1,
+      "condition_detector": [
+        72.0,
+        0.12,
+        0.4,
+        1.5
+      ]
+    },
+    {
+      "fold": "F2",
+      "held_out_participant_ids": [
+        "P02",
+        "P06",
+        "P12",
+        "P21",
+        "P24",
+        "P29",
+        "P33"
+      ],
+      "outer_training_participant_ids": [
+        "P01",
+        "P03",
+        "P04",
+        "P05",
+        "P07",
+        "P08",
+        "P09",
+        "P10",
+        "P11",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P20",
+        "P22",
+        "P23",
+        "P25",
+        "P26",
+        "P27",
+        "P28",
+        "P30",
+        "P31",
+        "P32",
+        "P34",
+        "P35"
+      ],
+      "lag_samples": 21,
+      "polarity": 1,
+      "condition_detector": [
+        76.0,
+        0.1,
+        0.4,
+        1.4
+      ]
+    },
+    {
+      "fold": "F3",
+      "held_out_participant_ids": [
+        "P01",
+        "P08",
+        "P15",
+        "P17",
+        "P25",
+        "P30",
+        "P34"
+      ],
+      "outer_training_participant_ids": [
+        "P02",
+        "P03",
+        "P04",
+        "P05",
+        "P06",
+        "P07",
+        "P09",
+        "P10",
+        "P11",
+        "P12",
+        "P13",
+        "P14",
+        "P16",
+        "P18",
+        "P19",
+        "P20",
+        "P21",
+        "P22",
+        "P23",
+        "P24",
+        "P26",
+        "P27",
+        "P28",
+        "P29",
+        "P31",
+        "P32",
+        "P33",
+        "P35"
+      ],
+      "lag_samples": 20,
+      "polarity": 1,
+      "condition_detector": [
+        68.0,
+        0.14,
+        0.35,
+        1.5
+      ]
+    },
+    {
+      "fold": "F4",
+      "held_out_participant_ids": [
+        "P03",
+        "P07",
+        "P11",
+        "P20",
+        "P22",
+        "P27",
+        "P32"
+      ],
+      "outer_training_participant_ids": [
+        "P01",
+        "P02",
+        "P04",
+        "P05",
+        "P06",
+        "P08",
+        "P09",
+        "P10",
+        "P12",
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "P17",
+        "P18",
+        "P19",
+        "P21",
+        "P23",
+        "P24",
+        "P25",
+        "P26",
+        "P28",
+        "P29",
+        "P30",
+        "P31",
+        "P33",
+        "P34",
+        "P35"
+      ],
+      "lag_samples": 23,
+      "polarity": 1,
+      "condition_detector": [
+        80.0,
+        0.12,
+        0.45,
+        1.6
+      ]
+    },
+    {
+      "fold": "F5",
+      "held_out_participant_ids": [
+        "P05",
+        "P10",
+        "P14",
+        "P16",
+        "P19",
+        "P23",
+        "P28"
+      ],
+      "outer_training_participant_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06",
+        "P07",
+        "P08",
+        "P09",
+        "P11",
+        "P12",
+        "P13",
+        "P15",
+        "P17",
+        "P18",
+        "P20",
+        "P21",
+        "P22",
+        "P24",
+        "P25",
+        "P26",
+        "P27",
+        "P29",
+        "P30",
+        "P31",
+        "P32",
+        "P33",
+        "P34",
+        "P35"
+      ],
+      "lag_samples": 18,
+      "polarity": 1,
+      "condition_detector": [
+        72.0,
+        0.1,
+        0.35,
+        1.4
+      ]
+    }
+  ],
+  "ddim_step_selection": {
+    "source": "Manuscript Sections 5.1 and 5.3; Supplementary Section S7",
+    "validation_scope": "outer_training_only",
+    "candidate_steps": [
+      10,
+      20,
+      30,
+      50
+    ],
+    "pcc_tolerance": 0.001,
+    "reported_validation_pcc": [
+      0.9574,
+      0.9646,
+      0.9679,
+      0.9684
+    ]
+  }
+}
